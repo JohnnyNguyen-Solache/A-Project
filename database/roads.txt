@@ -1,1 +1,21 @@
-{name, length, city, city, state, speed_limit}
+{name, length, speed_limit}
+
+
+{I-25, 462.12 miles, 75 mph (65 mph in urban areas), Las Cruces - Albuquerque - Santa Fe}
+{I-40, 373.51 miles, 75 mph (65 mph in urban areas), Albuquerque - Clovis (via US-60/US-84)}
+{US-550, 174.90 miles, 65–70 mph (35–55 mph in towns), Albuquerque - Rio Rancho - Farmington}
+{US-285, 358.20 miles, 65–70 mph (35–55 mph in towns), Santa Fe - Roswell - Carlsbad}
+{US-70, 448.30 miles, 65–70 mph (35–55 mph in towns), Las Cruces - Roswell - Clovis}
+{US-62/180, 108.40 miles, 65–70 mph (35–55 mph in towns), Carlsbad - Hobbs}
+{NM-18, 226.10 miles, 65–70 mph (35–55 mph in towns), Hobbs - Clovis}
+{NM-47, 58.30 miles, 45–55 mph, Albuquerque - South Valley}
+{NM-528, 17.80 miles, 45–55 mph, Albuquerque - Rio Rancho}
+
+
+{I-10, 391.99 miles, 75 mph (65 mph in Phoenix/Tucson urban areas), Phoenix - Tempe - Chandler - Tucson}
+{US-60, 401.90 miles, 65 mph (45–55 mph on surface segments), Surprise - Peoria - Glendale - Phoenix - Tempe - Mesa - Gilbert}
+{Loop 101, 60.99 miles, 65 mph, Peoria - Glendale - Phoenix - Scottsdale - Tempe - Mesa - Chandler}
+{Loop 202, 78.40 miles, 65 mph, Phoenix - Tempe - Mesa - Gilbert - Chandler}
+{Loop 303, 35.80 miles, 65 mph, Surprise - Peoria - Glendale}
+{I-17, 145.76 miles, 75 mph (65 mph in Phoenix), Phoenix - Glendale}
+{AZ-51, 16.00 miles, 65 mph, Phoenix}
