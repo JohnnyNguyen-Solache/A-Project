@@ -167,3 +167,6 @@ def main():
         print(f"Speed Limit: {road.speed_limit} mph")
         print(f"Estimated Travel Time: {road.travel_time()} hours")
         print()
+
+    g.print_path(g.a_star('Clovis', 'Gilbert', 'distance'))
+    g.print_path(g.a_star('Clovis', 'Gilbert', 'time'))
