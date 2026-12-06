@@ -8,18 +8,21 @@ class app():
         self.g = Class.graph()
         self.g.load_cities('cities.txt')
         self.g.load_roads('roads.txt')
-        names = []
+        self.city_names = {}
+        labels = []
         for c in self.g.cities:
-            names.append(c.name)
-        names.sort()
+            label = f"{c.name}, {c.state}"
+            self.city_names[label] = c.name
+            labels.append(label)
+        labels.sort()
 
         window.title("A* Route Finder")
 
         tkinter.Label(window, text="Start city").grid(row=0, column=0, padx=10, pady=5)
-        self.start_box = ttk.Combobox(window, values=names, state='readonly')
+        self.start_box = ttk.Combobox(window, values=labels, state='readonly')
         self.start_box.grid(row=0, column=1, padx=10, pady=5)
         tkinter.Label(window, text="Goal city").grid(row=1, column=0, padx=10, pady=5)
-        self.goal_box = ttk.Combobox(window, values=names, state='readonly')
+        self.goal_box = ttk.Combobox(window, values=labels, state='readonly')
         self.goal_box.grid(row=1, column=1, padx=10, pady=5)
 
         self.mode = tkinter.StringVar(value='distance')
@@ -32,12 +35,14 @@ class app():
         self.output.grid(row=4, column=0, columnspan=2, padx=10, pady=10)
 
     def find_path(self):
-        start = self.start_box.get()
-        goal = self.goal_box.get()
+        start_label = self.start_box.get()
+        goal_label = self.goal_box.get()
         mode = self.mode.get()
-        if start == '' or goal == '':
+        if start_label == '' or goal_label == '':
             self.show("Pick a start city and a goal city.")
             return
+        start = self.city_names[start_label]
+        goal = self.city_names[goal_label]
         if start == goal:
             self.show("The start and goal are the same city.")
             return
