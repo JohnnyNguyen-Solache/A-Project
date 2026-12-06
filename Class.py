@@ -172,5 +172,6 @@ def main():
         print(f"Estimated Travel Time: {road.travel_time()} hours")
         print()
 
-    g.print_path(g.a_star('Clovis', 'Gilbert', 'distance'))
-    g.print_path(g.a_star('Clovis', 'Gilbert', 'time'))
+    # Examples for running in the Class.py
+    #g.print_path(g.a_star('Clovis', 'Gilbert', 'distance'))
+    #g.print_path(g.a_star('Clovis', 'Gilbert', 'time'))
