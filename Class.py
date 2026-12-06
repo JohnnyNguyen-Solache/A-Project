@@ -31,10 +31,8 @@ class graph():
             for line in file:
                 print("Reading:", repr(line))
                 print("Split:", line.strip().split(','))
-
                 if line.strip() == "":
                     continue
-
                 name, latitude, longitude, state = line.strip().split(',')
                 city_obj = city(name, float(latitude), float(longitude), state)
                 self.add_city(city_obj)
