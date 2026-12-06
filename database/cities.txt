@@ -19,3 +19,14 @@ Scottsdale,33.494,-111.926,AZ
 Peoria,33.581,-112.237,AZ
 Tempe,33.426,-111.94,AZ
 Surprise,33.629,-112.368,AZ
+
+Salt Lake City,40.761,-111.891,UT
+West Valley City,40.692,-112.001,UT
+West Jordan,40.610,-111.939,UT
+Provo,40.234,-111.658,UT
+Orem,40.297,-111.694,UT
+Sandy,40.565,-111.839,UT
+Ogden,41.223,-111.974,UT
+St. George,37.097,-113.568,UT
+Layton,41.060,-111.971,UT
+Lehi,40.392,-111.850,UT
