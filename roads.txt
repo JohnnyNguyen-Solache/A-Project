@@ -1,0 +1,37 @@
+I-25,223,Las Cruces,Albuquerque,75
+I-25,63,Albuquerque,Santa Fe,75
+I-40,220,Albuquerque,Clovis,75
+US-550,20,Albuquerque,Rio Rancho,65
+US-550,165,Rio Rancho,Farmington,65
+US-285,197,Santa Fe,Roswell,65
+US-285,76,Roswell,Carlsbad,65
+US-70,184,Las Cruces,Roswell,65
+US-70,114,Roswell,Clovis,65
+US-62/180,70,Carlsbad,Hobbs,65
+NM-18,121,Hobbs,Clovis,65
+NM-47,9,Albuquerque,South Valley,45
+NM-528,17.8,Albuquerque,Rio Rancho,45
+I-10,275,Las Cruces,Tucson,75
+US-60,425,Albuquerque,Phoenix,65
+I-10,11,Phoenix,Tempe,65
+I-10,12,Tempe,Chandler,65
+I-10,100,Chandler,Tucson,75
+US-60,10,Surprise,Peoria,65
+US-60,6,Peoria,Glendale,65
+US-60,14,Glendale,Phoenix,65
+US-60,11,Phoenix,Tempe,65
+US-60,7,Tempe,Mesa,65
+US-60,8,Mesa,Gilbert,65
+Loop 101,6,Peoria,Glendale,65
+Loop 101,14,Glendale,Phoenix,65
+Loop 101,14,Phoenix,Scottsdale,65
+Loop 101,9,Scottsdale,Tempe,65
+Loop 101,7,Tempe,Mesa,65
+Loop 101,11,Mesa,Chandler,65
+Loop 202,11,Phoenix,Tempe,65
+Loop 202,7,Tempe,Mesa,65
+Loop 202,8,Mesa,Gilbert,65
+Loop 202,6,Gilbert,Chandler,65
+Loop 303,10,Surprise,Peoria,65
+Loop 303,6,Peoria,Glendale,65
+I-17,14,Phoenix,Glendale,65

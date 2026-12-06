@@ -1,4 +1,4 @@
-
+import math
 class city():
     def __init__(self, name, latitude, longitude, state):
         self.name = name
@@ -29,6 +29,12 @@ class graph():
     def load_cities(self, filename):
         with open(filename, 'r') as file:
             for line in file:
+                print("Reading:", repr(line))
+                print("Split:", line.strip().split(','))
+
+                if line.strip() == "":
+                    continue
+
                 name, latitude, longitude, state = line.strip().split(',')
                 city_obj = city(name, float(latitude), float(longitude), state)
                 self.add_city(city_obj)
