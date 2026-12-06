@@ -35,3 +35,17 @@ Loop 202,6,Gilbert,Chandler,65
 Loop 303,10,Surprise,Peoria,65
 Loop 303,6,Peoria,Glendale,65
 I-17,14,Phoenix,Glendale,65
+I-15,25,Ogden,Layton,75
+I-15,22,Layton,Salt Lake City,75
+I-15,12,Salt Lake City,Sandy,65
+I-15,10,Sandy,West Jordan,65
+I-15,28,West Jordan,Lehi,75
+I-15,14,Lehi,Orem,70
+I-15,7,Orem,Provo,65
+I-15,300,Provo,St. George,80
+I-215,10,Salt Lake City,West Valley City,65
+SR-201,8,West Valley City,West Jordan,65
+Bangerter Hwy,12,West Valley City,Sandy,55
+Mountain View Corridor,10,West Jordan,Lehi,65
+I-15,120,St. George,Phoenix,75
+US-89,140,St. George,Tucson,65
